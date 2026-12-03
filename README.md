@@ -4,7 +4,7 @@ Serhii Bahdasariants and Sergiy Yakovenko
 
 This repository holds the data, the code and the figures of the paper. It lets a reader regenerate every data figure (Figs 3 to 10), every supporting table (S1 to S4 Tables) and every statistic that the paper reports. Figs 1 and 2 and S1 Fig are illustrations with no data behind them. S2 Fig is a workflow diagram drawn with example recordings.
 
-An archived copy of the data and the code is deposited at Zenodo, https://doi.org/10.5281/zenodo.24765911.
+An archived copy of the data and the code is deposited at Zenodo, https://doi.org/10.5281/zenodo.24766034.
 
 ## What is where
 
@@ -110,7 +110,7 @@ The raw Delsys recordings, the per-trial processed data and the study database (
 
 ## Citing
 
-Please cite the paper named in the title and the archived record, https://doi.org/10.5281/zenodo.24765911. `CITATION.cff` carries the authors, ORCID iDs and keywords in a machine-readable form, and GitHub shows it under "Cite this repository".
+Please cite the paper named in the title and the archived record, https://doi.org/10.5281/zenodo.24766034. `CITATION.cff` carries the authors, ORCID iDs and keywords in a machine-readable form, and GitHub shows it under "Cite this repository".
 
 ## Licence
 
