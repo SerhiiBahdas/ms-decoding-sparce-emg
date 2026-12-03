@@ -10,9 +10,10 @@ activity is reconstructed from proximal recordings, the proximal signals alone m
 Set SIGNALS = ALL_SIGNALS to repeat it with all 15 muscles.
 
 Outputs (written to output/): Fig10.pdf and Fig10.png (the two-panel figure), fig10_overlap_matrices.pdf,
-and the statistics printed to the terminal (Bartlett's test, KMO, explained variance, shared occupancy bins).
+and the statistics printed to the terminal (Bartlett's test, KMO, explained variance, shared occupancy bins,
+and the shared bins of the UMAP projection for random seeds 1 to 10).
 UMAP is stochastic across library versions; the numbers in the paper come from the pinned environment in
-requirements.txt (umap-learn 0.5.12, random_state 12).
+requirements.txt (umap-learn 0.5.12, random_state 2).
 """
 from pathlib import Path
 
@@ -36,7 +37,7 @@ SIGNALS = ["DELT_A", "DELT_M", "DELT_P", "BIC_SH", "BIC_LO", "TRI_LAT", "TRI_LO"
 ALL_SIGNALS = SIGNALS + ["BRR", "FCR", "FDS", "FCU", "ECR", "EDC", "ECU", "ADP"]            # ADP = APB
 COLORS = ["#F0665A", "#F2B35A", "#555555"]
 NUM_BINS = 50
-SEED = 12
+SEED = 2
 
 # same typeface as the other figures (Helvetica; Arial if Helvetica is not installed)
 available = {f.name for f in font_manager.fontManager.ttflist}
@@ -102,11 +103,20 @@ for title, m in [("PCA", m_pca), ("UMAP", m_umap)]:
     print(f"{title} shared bins: grasp-grip {m[0, 1]}, grasp-pronate {m[0, 2]}, grip-pronate {m[1, 2]} "
           f"(occupied bins: grasp {m[0, 0]}, grip {m[1, 1]}, pronate {m[2, 2]})")
 
+# ---------------------------------------------------------------- UMAP with other random seeds
+# The layout of a UMAP projection depends on the random seed, so the shared bins are also counted
+# for seeds 1 to 10. The figure shows the projection of SEED.
+print("UMAP shared bins for random seeds 1 to 10 (grasp-grip, grasp-pronate, grip-pronate):")
+for seed in range(1, 11):
+    points = split(umap.UMAP(n_neighbors=15, min_dist=0.1, n_components=2, random_state=seed).fit_transform(all_data))
+    m = overlap_matrix(points)
+    print(f"  seed {seed:2d}: {m[0, 1]}, {m[0, 2]}, {m[1, 2]}")
+
 # ---------------------------------------------------------------- Fig 10 (two panels)
 fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.4), dpi=300)
 for ax, pts, xl, yl, label, note, note_xy, steps in [
         (axes[0], pca_points, "PC1, a.u.", "PC2, a.u.", "a.", "substantial overlap", (0.03, 0.96), (0.3, 0.2)),
-        (axes[1], umap_points, "UMAP1, a.u.", "UMAP2, a.u.", "b.", "minimal overlap", (0.03, 0.96), (5, 15))]:
+        (axes[1], umap_points, "UMAP1, a.u.", "UMAP2, a.u.", "b.", "minimal or no overlap", (0.03, 0.96), (5, 15))]:
     for trial, lab, c in zip(TRIAL_TYPES, LABELS, COLORS):
         ax.plot(pts[trial][:, 0], pts[trial][:, 1], color=c, lw=1.3, alpha=0.9, label=lab, solid_capstyle="round")
     ax.set_xlabel(xl); ax.set_ylabel(yl)
@@ -116,7 +126,7 @@ for ax, pts, xl, yl, label, note, note_xy, steps in [
     ax.tick_params(direction="out", length=3)
     ax.text(-0.22, 1.05, label, transform=ax.transAxes, fontsize=10, fontweight="bold", va="bottom")
     ax.text(note_xy[0], note_xy[1], note, transform=ax.transAxes, ha="left", va="top" if note_xy[1] > 0.5 else "bottom", fontsize=8, color="#333333")
-axes[0].legend(frameon=False, fontsize=8, loc="lower left", handlelength=1.2)
+axes[0].legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0.0, 0.90), handlelength=1.2)
 fig.tight_layout(w_pad=2.5)
 fig.savefig(OUT / "Fig10.pdf"); fig.savefig(OUT / "Fig10.png"); plt.close(fig)
 

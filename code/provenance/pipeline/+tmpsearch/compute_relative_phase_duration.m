@@ -25,7 +25,7 @@
 %
 %   AUTHOR ================================================================
 %   
-%   S.Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S.Bahdasariants, NEL, WVU
 %
 %   See also GETMETA, QRY, GETEVENT, COMPUTE_AVERAGE_PHASE_DURATION
 %

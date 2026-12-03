@@ -27,7 +27,7 @@ function scalors = compute_scalors_per_trial(signals, bPlot)
 %
 %   AUTHOR ================================================================
 %
-%   S. Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S. Bahdasariants, NEL, WVU
 %
 %   =======================================================================
 

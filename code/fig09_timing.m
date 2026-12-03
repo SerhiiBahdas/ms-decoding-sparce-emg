@@ -18,9 +18,15 @@ for k = 1:3
     v = D.tDecoding(sel);
     tDecoding = [tDecoding; v(:)]; %#ok<AGROW>
     grp = [grp; repmat(names(k), numel(v), 1)]; %#ok<AGROW>
-    fprintf('decoding, %-8s channels: median %.2f ms, mean %.2f +/- %.2f ms (n = %d)\n', names{k}, 1e3 * median(v), 1e3 * mean(v), 1e3 * std(v), numel(v));
+    fprintf('decoding, %-8s channels: median %.2f ms, mean %.2f +/- %.2f ms, 99th percentile %.2f ms, maximum %.2f ms, %d of %d packets above 13.5 ms\n', ...
+            names{k}, 1e3 * median(v), 1e3 * mean(v), 1e3 * std(v), 1e3 * pct(v, 0.99), 1e3 * max(v), sum(v > 13.5e-3), numel(v));
+    if k == 1, tAll = v(:); end
 end
-fprintf('processing: median %.2f ms, mean %.2f +/- %.2f ms (n = %d)\n', 1e3 * median(tProcessing), 1e3 * mean(tProcessing), 1e3 * std(tProcessing), numel(tProcessing));
+fprintf('processing: median %.2f ms, mean %.2f +/- %.2f ms, 99th percentile %.2f ms, maximum %.2f ms (n = %d)\n', ...
+        1e3 * median(tProcessing), 1e3 * mean(tProcessing), 1e3 * std(tProcessing), 1e3 * pct(tProcessing, 0.99), 1e3 * max(tProcessing), numel(tProcessing));
+tSum = tProcessing(:) + tAll;      % processing plus decoding with all channels, packet by packet
+fprintf('processing plus decoding, all channels: median %.1f ms, 99th percentile %.1f ms, maximum %.1f ms, %.1f%% of packets within 13.5 ms\n', ...
+        1e3 * median(tSum), 1e3 * pct(tSum, 0.99), 1e3 * max(tSum), 100 * mean(tSum <= 13.5e-3));
 grp = categorical(grp, names);
 
 figure('Color', 'w', 'Name', 'Fig9', 'Position', [100 100 700 400]);
@@ -37,3 +43,10 @@ violinplot(ax, grp, 1e3 * tDecoding, 'FaceColor', [0.9 0.8 1]);
 s = swarmchart(ax, grp, 1e3 * tDecoding, 2, [0.6 0.4 0.9], 'filled'); s.MarkerFaceAlpha = 0.5;
 b = boxchart(ax, grp, 1e3 * tDecoding, 'BoxFaceColor', 'k'); b.MarkerStyle = 'none';
 ylim(ax, [-1 40]); ylabel(ax, 'decoding time, ms'); title(ax, 'b. phase decoding per packet'); box(ax, 'off');
+
+function v = pct(x, p)
+% Percentile by linear interpolation of the sorted sample (no toolbox needed).
+x = sort(x(:)); n = numel(x);
+pos = p * (n - 1) + 1; lo = floor(pos); hi = ceil(pos);
+v = x(lo) + (pos - lo) * (x(hi) - x(lo));
+end

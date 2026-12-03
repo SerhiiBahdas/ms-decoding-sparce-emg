@@ -1,6 +1,6 @@
 # Original figure scripts
 
-These are the scripts that produced the panels of the published figures. They query the study database through the boxsci toolbox and are kept for provenance; the reviewer-facing scripts in `code/` reproduce the same panels from the exported data without the database. Their numbering predates the final figure order:
+These scripts draw the figure panels directly from the study database through the boxsci toolbox. They are kept for provenance and need the database, which is not deposited. The scripts in `code/` draw the same panels from the exported data files, and they are the ones that reproduce the paper. The scripts here read the decoded phase that the timer-driven implementation stored in the database (`refined_prediction` tables). The paper uses the decoded phase of the deterministic replay (`code/provenance/pipeline/replay_decoding.m`), so the numbers of these scripts differ from the paper. Their file names follow an earlier order of the figures.
 
 | Original script | Manuscript figure |
 |---|---|
@@ -11,7 +11,7 @@ These are the scripts that produced the panels of the published figures. They qu
 | `FIG7.m` | Fig 9 (timing) |
 | `FIG8.m` | Fig 7 (distal muscles predicted from proximal EMG) |
 | `FIG9.m` | Fig 8 (proximal muscles predicted from distal EMG) |
-| `FIGURE10A_V2.py`, `FIGURE10B_V2.py` | Fig 10 (PCA and UMAP; superseded by `code/fig10_pca_umap.py`) |
+| `FIGURE10A_V2.py`, `FIGURE10B_V2.py` | Fig 10 (PCA and UMAP, reproduced for the paper by `code/fig10_pca_umap.py`) |
 
 The panels of Figs 5 and 6 were produced by running one script per panel with a few lines changed. Only one copy of each is kept here; the variants differed as follows.
 
@@ -19,6 +19,6 @@ The panels of Figs 5 and 6 were produced by running one script per panel with a 
 
 `FIG6c.m` (Fig 5, twelve panels): `idSubjectList` set to `[2]`, `[3]`, `[5]` or `[1]` (manuscript subjects 1 to 4) and `Signal_prediction.sTable` set as above for the three rows.
 
-`code/provenance/export_figure_data.m` loops over exactly these combinations and writes the data the reviewer scripts read.
+`code/provenance/export_figure_data.m` loops over exactly these combinations, takes the decoded phase from `code/data/replay_decoded_phase.mat` and writes the data files that the scripts in `code/` read.
 
-`TEMPLATE.mat`, which `FIG8.m`, `FIG9.m` and the pipeline scripts load, is the file now kept as `code/data/task_templates.mat`.
+`TEMPLATE.mat`, which `FIG8.m`, `FIG9.m` and the pipeline scripts load, is the file kept here as `code/data/task_templates.mat`.

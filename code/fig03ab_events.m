@@ -1,6 +1,6 @@
 %% Fig 3a,b. Accelerometer and contact-force signals used to segment the movement sequence
 % Data file: data/fig03ab_events.mat (one representative subject, 25 repetitions of the grasp task)
-%   UserData(1).meanData  accelerometer, y axis of the sensor over FDS, low-pass filtered at 10 Hz,
+%   UserData(1).meanData  accelerometer, y axis of the sensor over APB, low-pass filtered at 10 Hz,
 %                         sampled at nRate_acc (148.15 Hz), in g
 %   UserData(2).meanData  force-sensitive resistor on the object, % of full scale, sampled at nRate_emg (1925.9 Hz)
 %   tSTARTMOV, tGRASP, tRELEASE, tENDMOV   event times (s) of each repetition
@@ -28,7 +28,7 @@ figure('Color', 'w', 'Name', 'Fig3ab', 'Position', [100 100 560 540]);
 tiledlayout(2, 1, 'TileSpacing', 'compact');
 ax = nexttile;
 plotMeanSd(ax, t, segAcc, [0.29 0.55 0.94], tGrasp, tRelease);
-ylabel('acceleration, m/s^2'); title('a. accelerometer (sensor over FDS)');
+ylabel('acceleration, m/s^2'); title('a. accelerometer (sensor over APB)');
 ax = nexttile;
 plotMeanSd(ax, t, segFsr, [0 0 0], tGrasp, tRelease);
 ylabel('contact force, % full scale'); xlabel('time, n.u.'); title('b. force-sensitive resistor');

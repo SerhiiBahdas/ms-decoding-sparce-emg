@@ -25,7 +25,7 @@ function signals = collect_all_trials(sTable, idTrialList, sSignalList)
 %
 %   AUTHOR ================================================================
 %
-%   S.Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S.Bahdasariants, NEL, WVU
 %
 %   See also GETMETA, QRY, GETSIGNAL
 %

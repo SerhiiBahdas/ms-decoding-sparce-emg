@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from factor_analyzer import calculate_bartlett_sphericity, calculate_kmo
 
 # Load the MAT file
-mat_data = sio.loadmat('/Users/seba/Library/CloudStorage/GoogleDrive-sb0220@mix.wvu.edu/Shared drives/DECODER SB-SY/NOVEMBER DEV/FIGURES/FIGURE_UMAP.mat')  # Replace with the correct file path
+mat_data = sio.loadmat('FIGURE_UMAP.mat')  # Replace with the correct file path
 
 # Define trial types and signals
 trial_types = ['GRASP25', 'GRIP25', 'PRONATE25']

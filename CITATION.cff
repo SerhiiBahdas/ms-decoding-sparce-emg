@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or these data, please cite the paper named in the title and this repository."
+message: "If you use this code or these data, please cite the paper named in the title and the archived record."
 type: software
 title: "A phase decoder for reconstructing missing muscle activity: figure code and data"
 authors:
@@ -11,6 +11,7 @@ authors:
     given-names: Sergiy
     orcid: "https://orcid.org/0000-0002-5946-6409"
     affiliation: "West Virginia University"
+doi: "10.5281/zenodo.24765911"
 repository-code: "https://github.com/SerhiiBahdas/ms-decoding-sparce-emg"
 abstract: "Data and scripts that regenerate the figures and statistics of a study in which the phase of a stereotyped arm movement is decoded from a sparse set of surface EMG channels and the activity of missing muscles is read from task-specific templates."
 keywords:
@@ -25,4 +26,4 @@ license:
   - MIT
   - CC-BY-4.0
 version: "1.0.0"
-date-released: "2026-10-24"
+date-released: "2026-12-02"

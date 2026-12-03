@@ -20,7 +20,7 @@ plot_templates(TEMPLATE.template);
 %
 %   AUTHOR ================================================================
 %   
-%   S.Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S.Bahdasariants, NEL, WVU
 %
 %   See also divideArrayByPercentage, normalizeSignal, interp1
 %

@@ -1,0 +1,136 @@
+channels_used,participant,performed_task,template_task,template_of_performed_task,n_repetitions,median,Q1,Q3,median_template_alone
+all 15 muscles,subject 1,grasp,grasp,yes,10,0.07,0.06,0.097,0.07
+all 15 muscles,subject 1,grasp,grip,no,10,0.08,0.068,0.138,0.078
+all 15 muscles,subject 1,grasp,pronate,no,10,0.158,0.06,0.188,0.155
+all 15 muscles,subject 1,grip,grasp,no,10,0.096,0.077,0.21,0.096
+all 15 muscles,subject 1,grip,grip,yes,10,0.085,0.076,0.107,0.085
+all 15 muscles,subject 1,grip,pronate,no,10,0.122,0.112,0.155,0.122
+all 15 muscles,subject 1,pronate,grasp,no,10,0.161,0.099,0.251,0.161
+all 15 muscles,subject 1,pronate,grip,no,10,0.099,0.093,0.125,0.101
+all 15 muscles,subject 1,pronate,pronate,yes,10,0.095,0.085,0.13,0.095
+all 15 muscles,subject 2,grasp,grasp,yes,10,0.061,0.047,0.065,0.061
+all 15 muscles,subject 2,grasp,grip,no,10,0.109,0.061,0.126,0.099
+all 15 muscles,subject 2,grasp,pronate,no,10,0.134,0.117,0.172,0.136
+all 15 muscles,subject 2,grip,grasp,no,10,0.12,0.066,0.146,0.12
+all 15 muscles,subject 2,grip,grip,yes,10,0.096,0.051,0.127,0.096
+all 15 muscles,subject 2,grip,pronate,no,10,0.094,0.081,0.123,0.096
+all 15 muscles,subject 2,pronate,grasp,no,10,0.063,0.057,0.072,0.069
+all 15 muscles,subject 2,pronate,grip,no,10,0.071,0.059,0.125,0.057
+all 15 muscles,subject 2,pronate,pronate,yes,10,0.054,0.049,0.075,0.054
+all 15 muscles,subject 3,grasp,grasp,yes,10,0.051,0.038,0.077,0.051
+all 15 muscles,subject 3,grasp,grip,no,10,0.112,0.099,0.169,0.119
+all 15 muscles,subject 3,grasp,pronate,no,10,0.452,0.403,0.467,0.452
+all 15 muscles,subject 3,grip,grasp,no,10,0.067,0.046,0.112,0.067
+all 15 muscles,subject 3,grip,grip,yes,10,0.128,0.119,0.154,0.128
+all 15 muscles,subject 3,grip,pronate,no,10,0.115,0.098,0.127,0.111
+all 15 muscles,subject 3,pronate,grasp,no,10,0.067,0.063,0.074,0.066
+all 15 muscles,subject 3,pronate,grip,no,10,0.083,0.056,0.116,0.064
+all 15 muscles,subject 3,pronate,pronate,yes,10,0.097,0.078,0.122,0.097
+all 15 muscles,subjects 1-3 pooled,grasp,grasp,yes,30,0.061,0.047,0.083,0.061
+all 15 muscles,subjects 1-3 pooled,grasp,grip,no,30,0.106,0.074,0.132,0.106
+all 15 muscles,subjects 1-3 pooled,grasp,pronate,no,30,0.175,0.12,0.361,0.169
+all 15 muscles,subjects 1-3 pooled,grip,grasp,no,30,0.089,0.066,0.15,0.089
+all 15 muscles,subjects 1-3 pooled,grip,grip,yes,30,0.113,0.075,0.139,0.113
+all 15 muscles,subjects 1-3 pooled,grip,pronate,no,30,0.113,0.092,0.14,0.114
+all 15 muscles,subjects 1-3 pooled,pronate,grasp,no,30,0.075,0.063,0.135,0.081
+all 15 muscles,subjects 1-3 pooled,pronate,grip,no,30,0.093,0.059,0.122,0.085
+all 15 muscles,subjects 1-3 pooled,pronate,pronate,yes,30,0.085,0.057,0.117,0.085
+all 15 muscles,subject 4 (unobserved),grasp,grasp,yes,25,0.072,0.06,0.139,0.072
+all 15 muscles,subject 4 (unobserved),grasp,grip,no,25,0.212,0.166,0.306,0.207
+all 15 muscles,subject 4 (unobserved),grasp,pronate,no,25,0.168,0.135,0.219,0.166
+all 15 muscles,subject 4 (unobserved),grip,grasp,no,25,0.072,0.055,0.146,0.065
+all 15 muscles,subject 4 (unobserved),grip,grip,yes,25,0.137,0.063,0.144,0.137
+all 15 muscles,subject 4 (unobserved),grip,pronate,no,25,0.135,0.112,0.169,0.131
+all 15 muscles,subject 4 (unobserved),pronate,grasp,no,25,0.199,0.116,0.289,0.19
+all 15 muscles,subject 4 (unobserved),pronate,grip,no,25,0.119,0.058,0.127,0.116
+all 15 muscles,subject 4 (unobserved),pronate,pronate,yes,25,0.117,0.108,0.139,0.117
+proximal muscles only,subject 1,grasp,grasp,yes,10,0.07,0.064,0.093,0.07
+proximal muscles only,subject 1,grasp,grip,no,10,0.084,0.074,0.098,0.083
+proximal muscles only,subject 1,grasp,pronate,no,10,0.096,0.069,0.116,0.107
+proximal muscles only,subject 1,grip,grasp,no,10,0.126,0.083,0.174,0.126
+proximal muscles only,subject 1,grip,grip,yes,10,0.103,0.09,0.121,0.103
+proximal muscles only,subject 1,grip,pronate,no,10,0.116,0.1,0.147,0.116
+proximal muscles only,subject 1,pronate,grasp,no,10,0.153,0.125,0.198,0.153
+proximal muscles only,subject 1,pronate,grip,no,10,0.131,0.117,0.145,0.133
+proximal muscles only,subject 1,pronate,pronate,yes,10,0.139,0.125,0.172,0.139
+proximal muscles only,subject 2,grasp,grasp,yes,10,0.139,0.119,0.152,0.139
+proximal muscles only,subject 2,grasp,grip,no,10,0.092,0.066,0.128,0.092
+proximal muscles only,subject 2,grasp,pronate,no,10,0.122,0.117,0.138,0.123
+proximal muscles only,subject 2,grip,grasp,no,10,0.134,0.088,0.15,0.134
+proximal muscles only,subject 2,grip,grip,yes,10,0.124,0.099,0.168,0.124
+proximal muscles only,subject 2,grip,pronate,no,10,0.121,0.085,0.136,0.121
+proximal muscles only,subject 2,pronate,grasp,no,10,0.081,0.07,0.082,0.082
+proximal muscles only,subject 2,pronate,grip,no,10,0.069,0.06,0.082,0.081
+proximal muscles only,subject 2,pronate,pronate,yes,10,0.064,0.049,0.074,0.064
+proximal muscles only,subject 3,grasp,grasp,yes,10,0.073,0.042,0.133,0.073
+proximal muscles only,subject 3,grasp,grip,no,10,0.15,0.112,0.178,0.135
+proximal muscles only,subject 3,grasp,pronate,no,10,0.101,0.084,0.193,0.102
+proximal muscles only,subject 3,grip,grasp,no,10,0.176,0.168,0.187,0.176
+proximal muscles only,subject 3,grip,grip,yes,10,0.181,0.178,0.192,0.181
+proximal muscles only,subject 3,grip,pronate,no,10,0.166,0.118,0.185,0.165
+proximal muscles only,subject 3,pronate,grasp,no,10,0.091,0.075,0.141,0.09
+proximal muscles only,subject 3,pronate,grip,no,10,0.127,0.07,0.189,0.157
+proximal muscles only,subject 3,pronate,pronate,yes,10,0.115,0.098,0.152,0.115
+proximal muscles only,subjects 1-3 pooled,grasp,grasp,yes,30,0.096,0.064,0.137,0.096
+proximal muscles only,subjects 1-3 pooled,grasp,grip,no,30,0.102,0.074,0.153,0.105
+proximal muscles only,subjects 1-3 pooled,grasp,pronate,no,30,0.117,0.084,0.126,0.115
+proximal muscles only,subjects 1-3 pooled,grip,grasp,no,30,0.152,0.098,0.18,0.152
+proximal muscles only,subjects 1-3 pooled,grip,grip,yes,30,0.141,0.1,0.181,0.141
+proximal muscles only,subjects 1-3 pooled,grip,pronate,no,30,0.128,0.097,0.159,0.13
+proximal muscles only,subjects 1-3 pooled,pronate,grasp,no,30,0.094,0.08,0.145,0.099
+proximal muscles only,subjects 1-3 pooled,pronate,grip,no,30,0.102,0.069,0.139,0.111
+proximal muscles only,subjects 1-3 pooled,pronate,pronate,yes,30,0.11,0.07,0.147,0.11
+proximal muscles only,subject 4 (unobserved),grasp,grasp,yes,25,0.175,0.124,0.232,0.175
+proximal muscles only,subject 4 (unobserved),grasp,grip,no,25,0.135,0.08,0.208,0.119
+proximal muscles only,subject 4 (unobserved),grasp,pronate,no,25,0.141,0.124,0.208,0.18
+proximal muscles only,subject 4 (unobserved),grip,grasp,no,25,0.154,0.113,0.214,0.152
+proximal muscles only,subject 4 (unobserved),grip,grip,yes,25,0.198,0.161,0.221,0.198
+proximal muscles only,subject 4 (unobserved),grip,pronate,no,25,0.188,0.162,0.204,0.19
+proximal muscles only,subject 4 (unobserved),pronate,grasp,no,25,0.142,0.097,0.18,0.142
+proximal muscles only,subject 4 (unobserved),pronate,grip,no,25,0.151,0.135,0.195,0.187
+proximal muscles only,subject 4 (unobserved),pronate,pronate,yes,25,0.195,0.182,0.21,0.195
+distal muscles only,subject 1,grasp,grasp,yes,10,0.075,0.062,0.086,0.075
+distal muscles only,subject 1,grasp,grip,no,10,0.131,0.058,0.202,0.096
+distal muscles only,subject 1,grasp,pronate,no,10,0.184,0.092,0.211,0.184
+distal muscles only,subject 1,grip,grasp,no,10,0.103,0.059,0.17,0.14
+distal muscles only,subject 1,grip,grip,yes,10,0.143,0.096,0.15,0.143
+distal muscles only,subject 1,grip,pronate,no,10,0.162,0.119,0.233,0.162
+distal muscles only,subject 1,pronate,grasp,no,10,0.225,0.201,0.255,0.225
+distal muscles only,subject 1,pronate,grip,no,10,0.09,0.079,0.114,0.093
+distal muscles only,subject 1,pronate,pronate,yes,10,0.082,0.065,0.095,0.082
+distal muscles only,subject 2,grasp,grasp,yes,10,0.079,0.07,0.087,0.079
+distal muscles only,subject 2,grasp,grip,no,10,0.123,0.084,0.142,0.127
+distal muscles only,subject 2,grasp,pronate,no,10,0.115,0.077,0.125,0.111
+distal muscles only,subject 2,grip,grasp,no,10,0.109,0.068,0.149,0.112
+distal muscles only,subject 2,grip,grip,yes,10,0.084,0.053,0.107,0.084
+distal muscles only,subject 2,grip,pronate,no,10,0.057,0.051,0.138,0.057
+distal muscles only,subject 2,pronate,grasp,no,10,0.086,0.069,0.133,0.079
+distal muscles only,subject 2,pronate,grip,no,10,0.111,0.078,0.122,0.061
+distal muscles only,subject 2,pronate,pronate,yes,10,0.053,0.039,0.08,0.053
+distal muscles only,subject 3,grasp,grasp,yes,10,0.057,0.054,0.084,0.057
+distal muscles only,subject 3,grasp,grip,no,10,0.136,0.115,0.158,0.142
+distal muscles only,subject 3,grasp,pronate,no,10,0.295,0.151,0.467,0.296
+distal muscles only,subject 3,grip,grasp,no,10,0.091,0.063,0.137,0.116
+distal muscles only,subject 3,grip,grip,yes,10,0.098,0.077,0.132,0.098
+distal muscles only,subject 3,grip,pronate,no,10,0.137,0.114,0.164,0.139
+distal muscles only,subject 3,pronate,grasp,no,10,0.071,0.056,0.151,0.085
+distal muscles only,subject 3,pronate,grip,no,10,0.115,0.097,0.128,0.114
+distal muscles only,subject 3,pronate,pronate,yes,10,0.102,0.076,0.124,0.102
+distal muscles only,subjects 1-3 pooled,grasp,grasp,yes,30,0.076,0.058,0.087,0.076
+distal muscles only,subjects 1-3 pooled,grasp,grip,no,30,0.129,0.094,0.158,0.13
+distal muscles only,subjects 1-3 pooled,grasp,pronate,no,30,0.151,0.104,0.224,0.152
+distal muscles only,subjects 1-3 pooled,grip,grasp,no,30,0.106,0.06,0.159,0.112
+distal muscles only,subjects 1-3 pooled,grip,grip,yes,30,0.1,0.074,0.144,0.1
+distal muscles only,subjects 1-3 pooled,grip,pronate,no,30,0.129,0.071,0.171,0.131
+distal muscles only,subjects 1-3 pooled,pronate,grasp,no,30,0.135,0.07,0.225,0.134
+distal muscles only,subjects 1-3 pooled,pronate,grip,no,30,0.108,0.079,0.124,0.093
+distal muscles only,subjects 1-3 pooled,pronate,pronate,yes,30,0.077,0.054,0.106,0.077
+distal muscles only,subject 4 (unobserved),grasp,grasp,yes,25,0.072,0.05,0.111,0.072
+distal muscles only,subject 4 (unobserved),grasp,grip,no,25,0.212,0.2,0.28,0.215
+distal muscles only,subject 4 (unobserved),grasp,pronate,no,25,0.19,0.171,0.236,0.182
+distal muscles only,subject 4 (unobserved),grip,grasp,no,25,0.083,0.061,0.144,0.08
+distal muscles only,subject 4 (unobserved),grip,grip,yes,25,0.069,0.059,0.126,0.069
+distal muscles only,subject 4 (unobserved),grip,pronate,no,25,0.131,0.091,0.144,0.125
+distal muscles only,subject 4 (unobserved),pronate,grasp,no,25,0.287,0.23,0.343,0.287
+distal muscles only,subject 4 (unobserved),pronate,grip,no,25,0.169,0.083,0.198,0.148
+distal muscles only,subject 4 (unobserved),pronate,pronate,yes,25,0.113,0.063,0.123,0.113

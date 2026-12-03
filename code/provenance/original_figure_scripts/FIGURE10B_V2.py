@@ -14,7 +14,7 @@ import umap
 #-----------------------------------------------
 # 1. Load and prepare the data (your existing code)
 #-----------------------------------------------
-mat_data = sio.loadmat('/Users/seba/Library/CloudStorage/GoogleDrive-sb0220@mix.wvu.edu/Shared drives/DECODER SB-SY/NOVEMBER DEV/FIGURES/FIGURE_UMAP.mat')  # Replace with correct path
+mat_data = sio.loadmat('FIGURE_UMAP.mat')  # Replace with correct path
 
 trial_types = ['GRASP25', 'GRIP25', 'PRONATE25']
 signals = ["DELT_A", "DELT_M", "DELT_P", "BIC_SH", "BIC_LO", "TRI_LAT", "TRI_LO"]

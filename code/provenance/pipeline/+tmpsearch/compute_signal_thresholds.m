@@ -27,7 +27,7 @@ function thresholds = compute_signal_thresholds(signals, bPlot)
 %
 %   %   AUTHOR ================================================================
 %   
-%   S.Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S.Bahdasariants, NEL, WVU
 %
 %   See also OTHER_RELEVANT_FUNCTIONS
 %

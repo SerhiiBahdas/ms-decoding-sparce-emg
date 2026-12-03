@@ -18,7 +18,7 @@
 %
 %   AUTHOR ================================================================
 %   
-%   S.Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S.Bahdasariants, NEL, WVU
 %
 %   See also COMPUTE_RELATIVE_PHASE_DURATION
 %

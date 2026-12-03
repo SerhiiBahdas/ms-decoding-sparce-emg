@@ -23,6 +23,13 @@ function template = get_templates(idSubjectList, nTemplateLenList, sTrialTypeLis
 %   Signal (struct)
 %   Structure containing signal information for processing.
 %
+%   OUTPUT ================================================================
+%
+%   template (struct)
+%   template.("TMP" + length).(trial type).(signal) is the average, across all
+%   repetitions of all participants in idSubjectList, of the chunk-normalized
+%   signal.
+%
 %   ======================================================================
 global nTempLenList
 
@@ -48,6 +55,10 @@ for iTmpLen = 1:length(nTemplateLenList)
         tEvent2 = tEvent2(1:2:end,:);
         tEvent3 = tEvent3(1:2:end,:); 
         
+        % Repetitions of every participant, pooled per signal. The template is the
+        % average across all of them (see the end of the trial loop).
+        reps = struct();
+
         for iTrial = 1:length(idTrialList)
 
             idTrial = idTrialList(iTrial);
@@ -113,9 +124,19 @@ for iTmpLen = 1:length(nTemplateLenList)
       
                 end   
 
-                template.("TMP" + nTemplateLen).(sTrialType).(Signal.sSignal) = mean(nSignal_all_reps,1);
+                sField = char(Signal.sSignal);
+                if ~isfield(reps, sField)
+                    reps.(sField) = [];
+                end
+                reps.(sField) = [reps.(sField); nSignal_all_reps];
 
             end
+        end
+
+        % Average across the pooled repetitions of all participants.
+        sFieldList = fieldnames(reps);
+        for iField = 1:length(sFieldList)
+            template.("TMP" + nTemplateLen).(sTrialType).(sFieldList{iField}) = mean(reps.(sFieldList{iField}), 1);
         end
     end
 

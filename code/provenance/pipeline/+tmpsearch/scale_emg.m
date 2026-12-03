@@ -48,7 +48,7 @@ function scale_emg(idTrialList, sSignalList, scalors, nRate, sTable_old, sTable_
 %
 %   AUTHOR ================================================================
 %
-%   S. Bahdasariants, NEL, WVU, sb0220@mix.wvu.edu
+%   S. Bahdasariants, NEL, WVU
 %
 %   ======================================================================
 

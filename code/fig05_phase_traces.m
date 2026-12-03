@@ -42,3 +42,18 @@ for ic = 1:numel(configs)
     end
 end
 title(tl, 'Average decoded phase of withheld movement sequences (mean and 95% CI)');
+
+%% Largest lead and lag of the mean decoded phase (values quoted in the Results)
+% The deviation is the mean decoded phase minus the diagonal. The last 5% of the sequence is
+% left out because it holds the reset of the decoder at the end of the movement.
+k = t <= 0.95;
+fprintf('\nLargest lead (+) and lag (-) of the mean decoded phase, n.u., and where it occurs (time, n.u.)\n');
+for ic = 1:numel(configs)
+    for is = 1:numel(subjects)
+        for it = 1:numel(tasks)
+            m = mean(traces.(configs{ic}).(subjects{is}).(tasks{it}).prediction, 1) - t;
+            [lead, iLead] = max(m(k)); [lag, iLag] = min(m(k));
+            fprintf('%-9s %-23s %-8s lead %+.2f at %.2f, lag %+.2f at %.2f\n', configs{ic}, subjLabel{is}, tasks{it}, lead, t(iLead), lag, t(iLag));
+        end
+    end
+end
