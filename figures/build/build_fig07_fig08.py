@@ -221,7 +221,7 @@ def build(name, spec):
     fig.text(fx(grid_centre), fy(spec["xlabel_baseline"]), "time, n.u.", fontsize=FONT_LARGE,
              ha="center", va="baseline")
     legend = spec["legend"]
-    for y, colour, label in zip(legend["y"], ("k", spec["colour"]), ("experimental", "predicted")):
+    for y, colour, label in zip(legend["y"], ("k", spec["colour"]), ("measured", "predicted")):
         fig.add_artist(Line2D([fx(legend["line"][0]), fx(legend["line"][1])], [fy(y), fy(y)], color=colour))
         fig.text(fx(legend["text_left"]), fy(y + 17), label, fontsize=FONT_SMALL, va="baseline")
 
